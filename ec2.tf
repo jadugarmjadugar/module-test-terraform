@@ -1,4 +1,4 @@
 resource "aws_instance" "example" {
-  ami           = "ami-07860a2d7eb515d9a"
+  ami           = "ami-0c55b159cbfafe1f0"
   instance_type = "t3.micro"
 }
